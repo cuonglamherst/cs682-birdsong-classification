@@ -1,0 +1,7 @@
+species,prediction,confidence,visible_spectrogram_structure,gradcam_focus,interpretation
+Cardinalis cardinalis,Cardinalis cardinalis,0.6108,visible vocal syllables / tonal bands / note onsets,highlights bright vocal regions rather than blank background,model appears to use meaningful bird-call structure for this prediction
+Vireo olivaceus,Vireo olivaceus,0.5211,visible vocal syllables / tonal bands / note onsets,highlights bright vocal regions rather than blank background,model appears to use meaningful bird-call structure for this prediction
+Hylocichla mustelina,Hylocichla mustelina,0.4616,visible vocal syllables / tonal bands / note onsets,highlights bright vocal regions rather than blank background,model appears to use meaningful bird-call structure for this prediction
+Seiurus aurocapilla,Seiurus aurocapilla,0.3222,visible vocal syllables / tonal bands / note onsets,highlights bright vocal regions rather than blank background,model appears to use meaningful bird-call structure for this prediction
+Catharus guttatus,Catharus guttatus,0.2981,visible vocal syllables / tonal bands / note onsets,highlights bright vocal regions rather than blank background,model appears to use meaningful bird-call structure for this prediction
+Turdus migratorius,Turdus migratorius,0.2623,visible vocal syllables / tonal bands / note onsets,highlights bright vocal regions rather than blank background,model appears to use meaningful bird-call structure for this prediction
